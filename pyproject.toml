@@ -1,9 +1,22 @@
 [project]
 name = "adk-capstone-agent"
-version = "0.1.0"
+version = "0.2.0"
 description = "Synthetic ADK capstone agent for AI in 5 Days evaluation"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "pydantic>=2.7",
+]
+
+[project.optional-dependencies]
+otel = [
+    "opentelemetry-api>=1.25",
+    "opentelemetry-sdk>=1.25",
+]
+dev = [
+    "pytest>=8.0",
+]
 
 [tool.uv]
-dev-dependencies = []
+dev-dependencies = [
+    "pytest>=8.0",
+]
