@@ -1,0 +1,1 @@
+"""Synthetic ADK capstone package."""
